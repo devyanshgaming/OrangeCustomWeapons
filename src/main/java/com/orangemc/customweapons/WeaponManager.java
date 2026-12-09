@@ -57,7 +57,7 @@ public final class WeaponManager {
                 Attribute.ATTACK_DAMAGE,
                 new AttributeModifier(
                         new NamespacedKey(plugin, "riftblade_damage"),
-                        2.0,
+                        12.0,
                         AttributeModifier.Operation.ADD_NUMBER,
                         EquipmentSlotGroup.MAINHAND
                 )
