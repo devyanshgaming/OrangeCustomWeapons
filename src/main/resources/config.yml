@@ -2,22 +2,22 @@
 weapon:
   display-name: "&c&lCrimson Riftblade"
   unbreakable: true
-  normal-damage: 10.0
+  normal-damage: 20.0
 
 abilities:
   rift-slash:
-    damage: 8.0
+    damage: 20.0
     range: 8.0
     cooldown-seconds: 12
 
   blood-nova:
-    damage: 10.0
+    damage: 24.0
     radius: 4.0
     knockback: 1.15
     cooldown-seconds: 25
 
   crimson-hunger:
-    heal: 4.0
+    heal: 8.0
     cooldown-seconds: 5
 
 messages:
